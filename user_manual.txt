@@ -1,0 +1,75 @@
+USER MANUAL
+PET ADOPTION MANAGEMENT SYSTEM
+
+1. Introduction
+This C++ console application allows users to add, search, update, delete
+and display pet adoption records. It stores up to 100 records in memory.
+
+2. How to Run the Program
+Install a C++ compiler such as g++. Open a terminal in the directory
+containing pet_adoption.cpp.
+
+Windows (PowerShell with g++ available):
+    g++ -std=c++11 pet_adoption.cpp -o pet_adoption.exe
+    .\pet_adoption.exe
+
+Linux or macOS (with g++ available):
+    g++ -std=c++11 pet_adoption.cpp -o pet_adoption
+    ./pet_adoption
+
+The main menu appears when the application starts.
+
+3. Main Menu
+    1. Add Pet Record
+    2. Search Pet Record
+    3. Update Pet Record
+    4. Delete Pet Record
+    5. Display All Pet Records
+    6. Exit
+
+4. Add Pet Record
+Select option 1 and enter the pet's name, animal type, breed and age.
+Use a non-negative whole number for age.
+Select gender: 1 = Male, 2 = Female, 3 = Unknown.
+Select adoption status: 1 = Available, 2 = Adopted.
+The application assigns a Pet ID automatically, starting at 101, and
+displays a success message. If storage is full, the record is not added.
+
+5. Search Pet Record
+Select option 2 and enter a positive Pet ID.
+If found, the application displays the record's details.
+Otherwise, it displays a record-not-found message.
+
+6. Update Pet Record
+Select option 3 and enter the Pet ID.
+If found, choose the field to update:
+    1. Pet Name
+    2. Animal Type
+    3. Breed
+    4. Age
+    5. Gender
+    6. Adoption Status
+Enter the new information or select the appropriate option.
+The application updates one field at a time and displays a success message.
+Repeat this procedure to update additional fields.
+
+7. Delete Pet Record
+Select option 4 and enter the Pet ID.
+Review the displayed record. Enter Y or y to confirm deletion, or N to
+cancel. The application displays the result. Any response other than Y
+or y cancels deletion.
+
+8. Display All Pet Records
+Select option 5. The application displays existing records in ascending
+Pet ID order using bubble sort and shows the total number of records.
+If there are no records, it displays a no-records message.
+
+9. Exit
+Select option 6 to close the application normally.
+
+10. Important Notes
+- Records are stored in memory only and are lost when the program exits.
+- Pet IDs restart at 101 each time the application is launched.
+- Enter menu options and numeric fields as whole numbers, without extra
+  characters. Enter meaningful text rather than spaces alone.
+- The application is an academic console project, not a production system.
